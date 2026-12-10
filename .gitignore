@@ -1,0 +1,6 @@
+.DS_Store
+*Password*.docx
+*password*.docx
+.env
+.env.backup
+.env.production

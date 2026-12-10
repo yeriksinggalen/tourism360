@@ -1,0 +1,26 @@
+{
+    "id": "/",
+    "name": "Tourism360",
+    "short_name": "Tourism360",
+    "description": "Explore Indonesian destinations and plan a trip.",
+    "lang": "id",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#f8f6ef",
+    "theme_color": "#174737",
+    "icons": [
+        {
+            "src": "/icons/tourism-192.svg",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/icons/tourism-512.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}

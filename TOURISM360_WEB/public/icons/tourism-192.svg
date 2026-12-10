@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="Tourism360">
+  <rect width="192" height="192" rx="42" fill="#174737"/>
+  <circle cx="96" cy="96" r="62" fill="none" stroke="#f4cf86" stroke-width="3"/>
+  <path d="M96 39 106 83 151 96 106 109 96 153 86 109 41 96 86 83Z" fill="#f4cf86"/>
+</svg>
